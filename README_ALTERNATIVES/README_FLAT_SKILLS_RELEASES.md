@@ -145,4 +145,4 @@ A flat list view of all resources. Category: **Skills** | Sorted: by latest rele
 
 **Total Resources:** 8
 
-**Last Generated:** 2026-03-25
+**Last Generated:** 2026-03-26

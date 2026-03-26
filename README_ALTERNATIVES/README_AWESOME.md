@@ -29,9 +29,9 @@
 
 ## Latest Additions
 
+- [AIDE](https://github.com/WecoAI/aideml) by [WecoAI](https://github.com/WecoAI) - AIDE (AI-Driven Exploration) is an ML engineering agent that autonomously writes, runs, and iterates on code using tree search to optimize for measurable outcomes. Integrates with Claude Code for ML research tasks, data science competitions, and automated code optimization. Top performer on MLE-bench.
 - [Ruflo](https://github.com/ruvnet/ruflo) by [rUv](https://github.com/ruvnet) - An orchestration platform for deploying and coordinating multi-agent swarms. If I tried to go into detail it would probably crash my browser. An impressive feat of engineering that tries to cover everything and actually does a good job. Self-learning, autonomous multi-agent swarms, vector-based multi-layered memory, systematic planning, security guardrails, and so on. It's a growing project, and YMMV, but even just studying the patterns is immensely valuable, and it's clearly well-engineered.
 - [Claude Scientific Skills](https://github.com/K-Dense-AI/claude-scientific-skills) by [K-Dense](https://github.com/K-Dense-AI/) - "A set of ready-to-use Agent Skills for research, science, engineering, analysis, finance and writing." That's their description - modest, simple. That's how you can tell this is really one of the best skills repos on GitHub. If you've ever thought about getting a PhD... just read all of these documents instead. Also I think it IS an AI agent or something? Awesome.
-- [parry](https://github.com/vaporif/parry) by [Dmytro Onypko](https://github.com/vaporif) - Prompt injection scanner for Claude Code hooks. Scans tool inputs and outputs for injection attacks, secrets, and data exfiltration attempts. [NOTE: Early development phase but worth a look.].
 
 
 ## Contents
@@ -146,6 +146,7 @@
 
 ### General
 
+- [AIDE](https://github.com/WecoAI/aideml) by [WecoAI](https://github.com/WecoAI) - AIDE (AI-Driven Exploration) is an ML engineering agent that autonomously writes, runs, and iterates on code using tree search to optimize for measurable outcomes. Integrates with Claude Code for ML research tasks, data science competitions, and automated code optimization. Top performer on MLE-bench.
 - [cc-sessions](https://github.com/GWUDCAP/cc-sessions) by [toastdev](https://github.com/satoastshi) - An opinionated approach to productive development with Claude Code.
 - [cc-tools](https://github.com/Veraticus/cc-tools) by [Josh Symonds](https://github.com/Veraticus) - High-performance Go implementation of Claude Code hooks and utilities. Provides smart linting, testing, and statusline generation with minimal overhead.
 - [ccexp](https://github.com/nyatinte/ccexp) by [nyatinte](https://github.com/nyatinte) - Interactive CLI tool for discovering and managing Claude Code configuration files and slash commands with a beautiful terminal UI.

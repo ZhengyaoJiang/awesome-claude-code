@@ -475,11 +475,20 @@ A flat list view of all resources. Category: **Tooling** | Sorted: by date creat
 <tr>
 <td colspan="4"><img src="https://img.shields.io/github/stars/greggh/claude-code.nvim?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/greggh/claude-code.nvim?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/greggh/claude-code.nvim?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/greggh/claude-code.nvim?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/greggh/claude-code.nvim?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/greggh/claude-code.nvim?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/greggh/claude-code.nvim?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/greggh/claude-code.nvim?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/greggh/claude-code.nvim?style=flat-square" alt="license"></td>
 </tr>
+<tr>
+<td><a href="https://github.com/WecoAI/aideml"><b>AIDE</b></a><br>by <a href="https://github.com/WecoAI">WecoAI</a></td>
+<td>Tooling</td>
+<td>General</td>
+<td>AIDE (AI-Driven Exploration) is an ML engineering agent that autonomously writes, runs, and iterates on code using tree search to optimize for measurable outcomes. Integrates with Claude Code for ML research tasks, data science competitions, and automated code optimization. Top performer on MLE-bench.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/WecoAI/aideml?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/WecoAI/aideml?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/WecoAI/aideml?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/WecoAI/aideml?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/WecoAI/aideml?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/WecoAI/aideml?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/WecoAI/aideml?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/WecoAI/aideml?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/WecoAI/aideml?style=flat-square" alt="license"></td>
+</tr>
 </tbody>
 </table>
 
 ---
 
-**Total Resources:** 47
+**Total Resources:** 48
 
-**Last Generated:** 2026-03-25
+**Last Generated:** 2026-03-26
